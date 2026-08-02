@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# ── Large binary model files ────────────────────────────────────────────────
+# Base model cache (downloaded at runtime from HuggingFace)
+narration_model/base_model_cache/
+
+# LoRA checkpoint subdirectories (intermediate saves — only keep final adapter)
+narration_model/lora_adapter/checkpoint-*/
+
+# Optimizer, scaler, RNG state blobs (large, not needed for inference)
+narration_model/lora_adapter/*.pt
+narration_model/lora_adapter/*.pth
+
+# Trained XGBoost model blobs (large — reproduce via run_all.py)
+models/*.pkl
+
+# LoRA adapter weights (large binary -- train locally via src/finetune_narration.py)
+narration_model/lora_adapter/adapter_model.safetensors
+narration_model/lora_adapter/tokenizer.json
+
+# ── Datasets (third-party source data — do not publish) ─────────────────────
+# All raw source CSVs and prepared outputs stay local only.
+datasets/
+
+# ── Derived data files (reproducible via run_all.py) ────────────────────────
+data/events_clean.csv
+data/train.csv
+data/test.csv

@@ -1,0 +1,14 @@
+feature,importance
+recent_event_count_365d,0.48118603
+horizon_days,0.13236685
+historical_frequency_global,0.09338339
+days_since_last_event,0.06295864
+geography,0.045072928
+event_class,0.035485078
+recent_event_count_30d,0.031697508
+year,0.03153975
+recent_event_count_90d,0.028335745
+month,0.023006432
+month_of_year,0.01781227
+day_of_year,0.010910667
+quarter,0.00624474
